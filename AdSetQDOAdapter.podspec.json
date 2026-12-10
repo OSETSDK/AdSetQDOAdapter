@@ -1,7 +1,7 @@
 {
   "name": "AdSetQDOAdapter",
-  "version": "2.0.0.1",
-  "summary": "AdSetQDO iOS SDK 渠道适配器",
+  "version": "2.0.0.2",
+  "summary": "iOS 适配器",
   "homepage": "https://github.com/OSETSDK/AdSetQDOAdapter",
   "license": {
     "type": "MIT",
@@ -12,7 +12,7 @@
   },
   "source": {
     "git": "https://github.com/OSETSDK/AdSetQDOAdapter.git",
-    "tag": "2.0.0.1"
+    "tag": "2.0.0.2"
   },
   "platforms": {
     "ios": "12.0"
