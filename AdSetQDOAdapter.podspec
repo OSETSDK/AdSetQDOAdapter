@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name = 'AdSetQDOAdapter'
-  s.version = '2.0.0.0'
+  s.version = '2.0.0.0.1'
   s.summary = 'AdSetQDO iOS SDK 渠道适配器'
   s.homepage = 'https://github.com/OSETSDK/AdSetQDOAdapter'
   s.license = { :type => 'MIT', :file => 'LICENSE' }
@@ -16,6 +16,6 @@ Pod::Spec.new do |s|
   s.vendored_frameworks = 'AdSetQDOAdapter.xcframework'
   s.frameworks = 'Foundation', 'UIKit'
   s.dependency 'OSETCoreAd', '>= 7.0.4.8'
-  s.dependency 'AdSetQDOAdSDK/AdSetQDO', '= 3.9.4'
+  s.dependency 'AdSetQDOAdSDK/AdSetQDO', '= 3.9.4.1'
   s.user_target_xcconfig = { 'OTHER_LDFLAGS' => '-ObjC' }
 end
